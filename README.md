@@ -17,7 +17,7 @@ Jupyter Notebook
 
 📂 Dataset
 
-The dataset used in this project is: DS1_C5_S5_Hotel Dataset.csv
+The dataset used in this project is: Hotel Booking Analysis Dataset.csv
 
 Contains hotel booking details such as:
 Booking status (is_canceled)
