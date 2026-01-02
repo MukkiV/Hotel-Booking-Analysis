@@ -1,76 +1,43 @@
-# 📊 Hotel Booking Analysis – Revenue & Demand Intelligence
+# 📊 Hotel Booking Analysis
 
-## 🔍 Project Overview
-This project focuses on analyzing hotel booking data to uncover key patterns in demand, cancellations, customer behavior, and revenue performance. The objective is to support data-driven decision-making for pricing strategy, revenue management, and operational planning.
+## 📌 Project Description
+This project analyzes hotel booking data to study booking behavior, cancellations, customer characteristics, and revenue-related metrics. The aim is to apply data analysis techniques to explore patterns within hotel reservations and present findings in a structured and interpretable manner.
 
-The analysis combines exploratory data analysis, customer segmentation, and business-focused interpretation to convert raw booking data into actionable insights.
-
----
-
-## 🎯 Business Objectives
-- Analyze seasonal booking trends and demand fluctuations  
-- Identify cancellation risk drivers and revenue leakage  
-- Segment customers based on booking behavior  
-- Evaluate ADR and RevPAR performance  
-- Improve operational efficiency using data insights  
+The project highlights practical data analysis skills using Python, including data preprocessing, exploratory analysis, and customer segmentation.
 
 ---
 
-## 🗂️ Dataset
-- **Source:** Hotel booking transactional dataset  
-- **Data Type:** Historical hotel reservation records  
-- **Key Features:**
-  - Arrival dates and booking dates  
-  - Lead time and length of stay  
-  - Cancellation status  
-  - Average Daily Rate (ADR)  
-  - Hotel type (City / Resort)  
-  - Market segment and distribution channel  
-  - Customer special requests  
+## 📂 Project Files
+- **Hotel Booking Analysis Dataset.csv** – Dataset containing hotel booking records
+- **Hotel Booking Analysis.ipynb** – Jupyter Notebook with data cleaning, exploratory analysis, and modeling
+- **Hotel Booking Analysis.pptx** – Presentation summarizing the analysis
 
 ---
 
 ## 🛠️ Tools & Technologies
 - Python  
-- Pandas, NumPy  
-- Matplotlib, Seaborn  
-- Scikit-learn (K-Means Clustering)  
+- Pandas  
+- NumPy  
+- Matplotlib  
+- Seaborn  
+- Scikit-learn  
 - Jupyter Notebook  
-- PowerPoint (Executive Insights)
 
 ---
 
-## 📈 Analysis Workflow
-1. Data cleaning and preprocessing  
-2. Exploratory Data Analysis (EDA)  
-3. Booking demand and seasonality analysis  
-4. Cancellation trend analysis  
-5. Customer segmentation using K-Means  
-6. Revenue metrics analysis (ADR & RevPAR)  
-7. Business interpretation and recommendations  
+## 🔍 Scope of Analysis
+- Data cleaning and preprocessing  
+- Exploratory Data Analysis (EDA)  
+- Booking trends and seasonality analysis  
+- Cancellation pattern analysis  
+- Customer segmentation using K-Means clustering  
+- Revenue-related metric analysis  
 
 ---
 
-## 🧠 Key Insights
-- Clear seasonality with peak demand during mid-year months and low demand in winter.
-- Average cancellation rate is approximately 24%, with higher risk for long lead-time and OTA bookings.
-- Four customer segments identified:
-  - Families (high ADR, longer stays)
-  - Budget travelers (short stays, price-sensitive)
-  - Early planners (high ADR, high cancellation risk)
-  - Last-minute bookers (short lead time, mid-range ADR)
-- City hotels generate higher total revenue, while resort hotels achieve higher peak-season ADR.
-- Repeat guest rate is extremely low, highlighting weak customer retention.
+## 📈 Key Insights
+- Booking demand shows clear seasonal variation across the year.
+- A significant portion of bookings are cancelled, with higher cancellation rates linked to longer lead times.
+- Distinct customer segments are observed based on booking behavior, stay duration, and pricing.
+- Revenue metrics such as ADR vary notably across hotel types and time periods.
 
----
-
-## 💡 Business Recommendations
-- Apply dynamic pricing strategies aligned with seasonal demand.
-- Introduce tiered cancellation policies and deposits for long lead-time bookings.
-- Create segment-specific offers such as family packages and early-bird deals.
-- Increase focus on direct bookings to reduce OTA dependency.
-- Develop loyalty and remarketing strategies to improve repeat bookings.
-
----
-
-## 📁 Repository Structure
